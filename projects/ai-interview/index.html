@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Mock Interview · 基于 RAG 的智能面试辅导平台</title><meta name="description" content="面向求职者的 AI 模拟面试平台：岗位化 Hybrid RAG 题卡知识库，配合多 Agent 动态追问、语音交互与五维能力报告。第十七届中国大学生服务外包创新创业大赛 A05 赛题。">
+<meta property="og:type" content="website"><meta property="og:site_name" content="王沁扬 · Projects">
+<meta property="og:title" content="AI Mock Interview · 基于 RAG 的智能面试辅导平台"><meta property="og:description" content="面向求职者的 AI 模拟面试平台：岗位化 Hybrid RAG 题卡知识库，配合多 Agent 动态追问、语音交互与五维能力报告。第十七届中国大学生服务外包创新创业大赛 A05 赛题。">
+<meta property="og:url" content="https://wqyorxyq.github.io/projects/ai-interview/"><meta property="og:image" content="https://wqyorxyq.github.io/assets/a05.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Mock Interview · 基于 RAG 的智能面试辅导平台">
+<meta name="twitter:description" content="面向求职者的 AI 模拟面试平台：岗位化 Hybrid RAG 题卡知识库，配合多 Agent 动态追问、语音交互与五维能力报告。第十七届中国大学生服务外包创新创业大赛 A05 赛题。"><meta name="twitter:image" content="https://wqyorxyq.github.io/assets/a05.jpg">
+<link rel="stylesheet" href="../../style.css"></head><body>
+<main class="wrap narrow"><a class="back" href="../../#build">← Build</a>
+<h1>AI Mock Interview</h1><p class="zh big">基于 RAG 的智能面试辅导平台 · 第十七届服务外包创新创业大赛 A05</p>
+<div class="tags"><span class="tag">RAG</span><span class="tag">Qdrant</span><span class="tag">BM25 · RRF</span><span class="tag">Rerank</span><span class="tag">Python 爬虫</span><span class="tag">Spring AI</span></div>
+<div class="meta">
+  <div><b>Role</b>RAG 知识库 · 检索链路 · 动态追问</div>
+  <div><b>Period</b>2026.03 – 2026.04</div>
+  <div><b>Team</b>超级无敌 66 大队</div>
+</div>
+<p class="lead">面向求职者的 AI 模拟面试平台：围绕 Java 后端、Web 前端构建岗位化题卡知识库，用 Hybrid RAG 抑制大模型在专业面试中的“幻觉”，并由多 Agent 协同完成动态追问、语音交互与五维能力评估报告。</p>
+<p class="en">An AI mock-interview coach grounded in a role-specific knowledge base: hybrid retrieval keeps every question and follow-up on syllabus.</p>
+<div class="btns"><a class="btn primary" href="https://github.com/wqyorxyq/a05-final">查看代码</a><a class="btn" href="https://github.com/sry8848/a05-final">团队原仓库</a><a class="btn" href="https://github.com/wqyorxyq/a05-final#readme">运行指南</a></div>
+<img class="shot" src="../../assets/a05.jpg" alt="AI 模拟面试：回答批注与 AI 追问界面">
+
+<h2>我做了什么</h2>
+<ol class="contrib">
+  <li><div><b>知识库构建与爬虫</b>用 Python 爬虫采集公开面经、岗位 JD 与技术文章，结合人工筛选；清洗去除导航、广告与重复段落后整理为结构化题卡（题面、考察意图、得分点、常见误区、难度、证据引用），并标注“爬虫提取 / 人工编撰”来源，便于复核与版本维护。</div></li>
+  <li><div><b>结构感知切块</b>以 by-title packing 替代固定滑窗：遇标题即为结构边界，表格独立成单元；chunk 软上限 3000、硬上限 4500、最多 10 个语义单元。超长段落沿换行、列表与句号等自然边界切分并保留少量 overlap，降低跨章节拼接与主题污染。</div></li>
+  <li><div><b>Hybrid RAG 检索链路</b>Dense 向量与 BM25 双路并行召回，兼顾语义近似表达与 Redis、Raft、幂等等高辨识度术语；以 RRF 按排名融合两路结果，再经 gte-rerank-v2 精排，并加入题型、难度业务护栏。向量库为 Qdrant Hybrid Collection。</div></li>
+  <li><div><b>动态追问</b>在状态账本与策略池约束下，按当前考察焦点、题型与难度检索题卡，注入下一问的生成上下文，经 SSE 流式输出；每轮更新覆盖知识点与配额，让追问有主线、可控。</div></li>
+</ol>
+
+<h2>平台功能</h2><ul><li>简历智能解析与 AI 修改建议</li><li>语音 / 文字双模式面试，流式输出与语音播报</li><li>专业功底、工程经验、架构思维、逻辑分析、沟通表达五维雷达图报告</li><li>自动提取薄弱点，一键发起专项练习</li></ul>
+<p class="note">团队项目，原仓库 <a href="https://github.com/sry8848/a05-final">sry8848/a05-final</a>，个人 fork 见 <a href="https://github.com/wqyorxyq/a05-final">wqyorxyq/a05-final</a>。技术栈：Vue 3 · Spring Boot 3 · Spring AI · MySQL · Redis · RabbitMQ · Qdrant · 阿里云百炼 ASR / TTS。</p>
+</main></body></html>

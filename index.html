@@ -67,7 +67,7 @@
         <p class="door-zh">计算机视觉、图像处理、机器学习</p>
       </div>
       <div class="door-foot">
-        <ul class="door-list"><li>RiderSense · YOLO</li><li>Blind Cup Guide · OpenCV DNN</li><li>Fire Rescue Car · Raspberry Pi</li><li>Metro Ticketing · Java</li></ul>
+        <ul class="door-list"><li>AI Mock Interview · RAG</li><li>RiderSense · YOLO</li><li>Blind Cup Guide · OpenCV DNN</li><li>Fire Rescue Car · Raspberry Pi</li><li>Metro Ticketing · Java</li></ul>
         <span class="door-go" aria-hidden="true">↗</span>
       </div>
     </a>
@@ -157,27 +157,31 @@
   <div class="view-head">
     <div>
       <h2>Build</h2>
-      <p>关注“系统是否可靠”。视觉感知、嵌入式与桌面应用 —— 结构清楚、可复现，每个项目都附代码与运行指南。</p>
+      <p>关注“系统是否可靠”。检索增强、视觉感知、嵌入式与桌面应用 —— 结构清楚、可复现，每个项目都附代码与运行指南。</p>
     </div>
     <a class="back-btn" href="#">← 返回</a>
   </div>
 
   <div class="legend reveal"><span>No.</span><span>Project</span><span>What it does</span><span>Core</span><span></span></div>
   <ol class="rows">
+    <li class="row reveal"><a href="projects/ai-interview/" data-peek="assets/a05.jpg" data-m="-1,0,0,1" data-t="F · 反射">
+      <span class="i">01</span><h4>AI Mock Interview<span class="zh">基于 RAG 的智能面试辅导平台</span></h4>
+      <span class="d">岗位化题卡知识库 + Hybrid RAG 检索，支撑多 Agent 动态追问。</span>
+      <span class="core">RAG · Qdrant</span><span class="go">→</span></a></li>
     <li class="row reveal"><a href="projects/ridersense/" data-peek="assets/ridersense.png" data-m="0.990,-0.139,0.139,0.990" data-t="R(8°) · 旋转">
-      <span class="i">01</span><h4>RiderSense<span class="zh">后方来车触觉提醒研究原型</span></h4>
+      <span class="i">02</span><h4>RiderSense<span class="zh">后方来车触觉提醒研究原型</span></h4>
       <span class="d">后向视频中的来车检测，转为方向性触觉提醒。</span>
       <span class="core">YOLO · Haptics</span><span class="go">→</span></a></li>
     <li class="row reveal"><a href="projects/blind-cup-guide/" data-peek="assets/blindcup.png" data-m="1.150,0,0,1.150" data-t="S(1.15) · 缩放">
-      <span class="i">02</span><h4>Blind Cup Guide<span class="zh">视障辅助抓杯原型</span></h4>
+      <span class="i">03</span><h4>Blind Cup Guide<span class="zh">视障辅助抓杯原型</span></h4>
       <span class="d">ONNX 杯子与手部检测 + 中文语音引导 + 网页控制台。</span>
       <span class="core">C++ · OpenCV DNN</span><span class="go">→</span></a></li>
     <li class="row reveal"><a href="projects/fire-rescue-car/" data-peek="assets/firecar.png" data-m="1,0.300,0,1" data-t="H(0.30) · 剪切">
-      <span class="i">03</span><h4>Fire Rescue Car<span class="zh">仓库消防救援巡检小车</span></h4>
+      <span class="i">04</span><h4>Fire Rescue Car<span class="zh">仓库消防救援巡检小车</span></h4>
       <span class="d">巡线避障、火焰与安全标识检测、人员引导，支持模拟硬件。</span>
       <span class="core">Raspberry Pi</span><span class="go">→</span></a></li>
     <li class="row reveal"><a href="projects/hangzhou-metro/" data-peek="assets/metro.png" data-m="1.100,0,0.150,0.880" data-t="A · 一般线性变换">
-      <span class="i">04</span><h4>Metro Ticketing<span class="zh">杭州地铁自助购票模拟器</span></h4>
+      <span class="i">05</span><h4>Metro Ticketing<span class="zh">杭州地铁自助购票模拟器</span></h4>
       <span class="d">选站、票价、模拟支付与出票找零；JDK 17，无第三方依赖。</span>
       <span class="core">Java Swing</span><span class="go">→</span></a></li>
   </ol>
@@ -185,7 +189,7 @@
   <div class="build-note reveal">
     <div><b>Vision</b>YOLO · OpenCV DNN · ONNX，检测 → 追踪 → 决策的完整链路。</div>
     <div><b>Hardware</b>树莓派、触觉反馈与语音输出；消防小车与抓杯原型支持模拟模式离线演示。</div>
-    <div><b>Software</b>C++17 / Python / Java，配网页控制台与运行指南。</div>
+    <div><b>Software</b>C++17 / Python / Java；Hybrid RAG 知识库与检索链路，配网页控制台与运行指南。</div>
   </div>
 
   <div class="peek" aria-hidden="true"><img alt=""></div>
