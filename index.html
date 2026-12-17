@@ -1,38 +1,199 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>王沁扬 · Projects</title><meta name="description" content="王沁扬的项目合集：视觉交互、机器人、触觉反馈与 Web 应用。点开任一项目即可查看介绍、截图与代码。">
-<meta property="og:type" content="website"><meta property="og:site_name" content="王沁扬 · Projects">
-<meta property="og:title" content="王沁扬 · Projects"><meta property="og:description" content="王沁扬的项目合集：视觉交互、机器人、触觉反馈与 Web 应用。点开任一项目即可查看介绍、截图与代码。">
+<title>王沁扬 · Qinyang Wang — Games / Build</title>
+<meta name="description" content="王沁扬（Qinyang Wang）的作品集：Games —— 游戏交互与前端网页构建；Build —— 计算机视觉、图像处理与机器学习。">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website"><meta property="og:site_name" content="王沁扬 · Portfolio">
+<meta property="og:title" content="王沁扬 · Games / Build"><meta property="og:description" content="游戏交互与前端网页构建 / 计算机视觉、图像处理与机器学习。">
 <meta property="og:url" content="https://wqyorxyq.github.io/"><meta property="og:image" content="https://wqyorxyq.github.io/assets/echorate.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="王沁扬 · Projects">
-<meta name="twitter:description" content="王沁扬的项目合集：视觉交互、机器人、触觉反馈与 Web 应用。点开任一项目即可查看介绍、截图与代码。"><meta name="twitter:image" content="https://wqyorxyq.github.io/assets/echorate.png">
-<link rel="stylesheet" href="style.css"></head><body>
-<main class="wrap"><header class="hero"><h1>王沁扬 · Projects</h1>
-<p>视觉交互、机器人、触觉反馈与 Web 应用。点开任一项目查看介绍、截图与代码。</p>
-<p class="links"><a href="https://github.com/wqyorxyq">GitHub @wqyorxyq</a></p></header>
-<section class="grid">
-<a class="card" href="projects/echorate/">
-  <img src="assets/echorate.png" alt="EchoRate 截图" loading="lazy">
-  <div class="card-body"><h2>EchoRate</h2><p class="zh">欧美流行专辑测评网站</p>
-  <p>Explore albums with taste quizzes, tag-based recommendations, and a personal Top 10.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
-</a>
-<a class="card" href="projects/ridersense/">
-  <img src="assets/ridersense.png" alt="RiderSense 截图" loading="lazy">
-  <div class="card-body"><h2>RiderSense</h2><p class="zh">后方来车触觉提醒研究原型</p>
-  <p>See behind you. Feel where attention is needed. Rear-view video turned into directional haptic cues.</p><div class="tags"><span class="tag">Python</span><span class="tag">YOLO</span><span class="tag">Haptics</span></div></div>
-</a>
-<a class="card" href="projects/blind-cup-guide/">
-  <img src="assets/blindcup.png" alt="Blind Cup Guide 截图" loading="lazy">
-  <div class="card-body"><h2>Blind Cup Guide</h2><p class="zh">视障辅助抓杯原型</p>
-  <p>Cup-reaching assistance prototype with ONNX cup and hand detection and Chinese voice guidance.</p><div class="tags"><span class="tag">C++17</span><span class="tag">OpenCV DNN</span><span class="tag">ONNX</span></div></div>
-</a>
-<a class="card" href="projects/fire-rescue-car/">
-  <img src="assets/firecar.png" alt="Fire Rescue Car 截图" loading="lazy">
-  <div class="card-body"><h2>Fire Rescue Car</h2><p class="zh">仓库消防救援巡检小车</p>
-  <p>Raspberry Pi fire patrol robot with line following, obstacle avoidance, visual detection and a web dashboard.</p><div class="tags"><span class="tag">Python</span><span class="tag">Raspberry Pi</span><span class="tag">OpenCV</span></div></div>
-</a>
-<a class="card" href="projects/hangzhou-metro/">
-  <img src="assets/metro.png" alt="Hangzhou Metro Ticketing 截图" loading="lazy">
-  <div class="card-body"><h2>Hangzhou Metro Ticketing</h2><p class="zh">杭州地铁自助购票模拟器</p>
-  <p>Java Swing metro ticketing simulator with station selection, fares, simulated payment and change.</p><div class="tags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">Java2D</span></div></div>
-</a></section></main></body></html>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<a class="skip" href="#home">跳到内容</a>
+
+<!-- water displacement filter used by the 水镜 reflection -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="waterFx" x="0" y="0" width="100%" height="100%">
+    <feTurbulence id="waterTurb" type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="top">
+  <a class="mark" href="#">QINYANG WANG</a>
+  <nav aria-label="主导航">
+    <a href="#play" data-nav="play">Games</a>
+    <a href="#build" data-nav="build">Build</a>
+    <a href="https://github.com/wqyorxyq" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+
+<!-- ======================= LANDING ======================= -->
+<section id="home" class="home" data-view="home">
+  <div class="intro">
+    <div>
+      <p class="kicker">Portfolio — 2026</p>
+      <h1 class="hello">Hi,<br><span class="soft">Here is</span> <span class="b">QINYANG WANG</span>.<br>Welcome.</h1>
+    </div>
+    <aside>
+      <b>关卡 / 技术策划 · 前端 · 计算机视觉。</b>
+      <div class="roles"><span>CV</span><span>Robotics</span><span>UE5</span><span>Level Design</span><span>Web</span></div>
+    </aside>
+  </div>
+
+  <div class="doors">
+    <a class="door door-play" href="#play" data-go="play" aria-label="进入 Games：游戏交互与前端网页项目">
+      <div class="punk" aria-hidden="true"><div class="wm-rot"><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span></div></div>
+      <canvas id="doorCanvas" aria-hidden="true"></canvas>
+      <div class="door-head"><span>01 / GAMES</span></div>
+      <div>
+        <p class="door-title">GAMES</p>
+        <p class="door-zh">游戏交互、前端网页构建</p>
+      </div>
+      <div class="door-foot">
+        <ul class="door-list"><li>水镜遗城 · UE5</li><li>EchoRate · Web</li></ul>
+        <span class="door-go" aria-hidden="true">↗</span>
+      </div>
+    </a>
+    <a class="door door-build" href="#build" data-go="build" aria-label="进入 Build：视觉、机器人与系统项目">
+      <canvas id="matDoor" aria-hidden="true"></canvas>
+      <div class="door-head"><span>02 / BUILD</span><span class="mat" aria-hidden="true"><span class="mx"><i>1.00</i><i>0.00</i><i>0.00</i><i>1.00</i></span><span class="det">det <b>1.00</b></span></span></div>
+      <div>
+        <p class="door-title">Build</p>
+        <p class="door-zh">计算机视觉、图像处理、机器学习</p>
+      </div>
+      <div class="door-foot">
+        <ul class="door-list"><li>RiderSense · YOLO</li><li>Blind Cup Guide · OpenCV DNN</li><li>Fire Rescue Car · Raspberry Pi</li><li>Metro Ticketing · Java</li></ul>
+        <span class="door-go" aria-hidden="true">↗</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ======================= PLAY ======================= -->
+<section id="play" class="view view-play" data-view="play" hidden>
+  <div class="punk" aria-hidden="true"><div class="wm-rot"><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span><span class="wm">QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · QINYANGWANG · </span></div></div>
+  <canvas id="playCanvas" aria-hidden="true"></canvas>
+  <div class="view-head">
+    <div>
+      <h2>Games</h2>
+      <p>在我的视角中，交互存在于人与世界的方方面面。因此用技术的方式设计交互，无论游戏还是客户端，都是一种映射人本身的形式。提供体验，也是传递交流。</p>
+    </div>
+    <a class="back-btn" href="#">← 返回</a>
+  </div>
+
+  <!-- 01 游戏项目 -->
+  <div class="cat reveal">
+    <div class="cat-label"><span class="n">01</span><h3>游戏项目</h3><span class="en">Game</span><div class="cat-tags"><span class="core"><i></i>UE5</span><span class="core"><i></i>关卡设计</span></div></div>
+    <article class="feature">
+      <div>
+        <div class="showcase">
+          <div class="clip" data-tilt>
+            <img src="assets/wm_gameplay.gif" alt="《水镜遗城》实机画面：拉动机关、穿过水镜、第三人称云上平台跳跃" loading="lazy">
+            <span class="clip-tag">● LIVE GAMEPLAY</span>
+            <span class="sheen"></span>
+            <a class="clip-link" href="projects/watermirror/" aria-label="《水镜遗城》项目页"></a>
+          </div>
+          <a class="cover" href="https://lyrawang.itch.io/missingwatertown" target="_blank" rel="noopener" aria-label="itch.io 游戏页">
+            <img src="https://img.itch.zone/aW1nLzMxOTY1OTI3LnBuZw==/347x500/KN74D0.png" alt="《水镜遗城》MissingWaterTown 游戏封面">
+          </a>
+        </div>
+      </div>
+      <div class="f-meta">
+        <h4>《水镜遗城》</h4>
+        <p class="sub">The Drowned Reflection · MissingWaterTown · 2026.10 – 2026.11</p>
+        <p class="genre">第一人称解谜 × 第三人称平台跳跃</p>
+        <p class="role">主策划 · 关卡 / 技术策划 · 程序 · UI 设计</p>
+        <p class="over">玩家经水镜在历史与现实世界之间穿梭，反复操作空间机关；以空间谜题与 NPC 证词交替推进三个关卡。已在 itch.io 发布 Windows 版。</p>
+        <ul class="stack"><li>UE5</li><li>Blueprint</li><li>DataTable</li><li>白盒 / 灰盒</li><li>GDD</li><li>Git LFS</li></ul>
+        <div class="acc">
+          <details open><summary>三关白盒动线</summary><p>从 0 完整策划复合的平台跳跃与技能解谜玩法，手绘多张平面关卡图与证据链条；完整产出白盒，独立完成从块体坐标到蓝图映射的全过程。</p></details>
+          <details><summary>空间谜题与证据链</summary><p>设计核心证据与推理，每关空间操作与证词核对交替；终关五证据推理回收前两关线索。</p></details>
+          <details><summary>协作与交付</summary><p>作为团队领导者，全面掌控任务节奏，进行团队间沟通并划分 DDL。以 45 项任务、6 个内部里程碑（灰盒 → 串关 → 内容冻结 → 候选包）推进，用 Git LFS 协调策划、程序、技术美术与美术；在飞书编写每关防卡关验收用例，参与 UI 结构与部分 UMG 原型、发布资料与演示整理。</p></details>
+        </div>
+        <div class="sheets">
+          <p class="sheets-h"><span>关卡图纸 · 三关白盒平面</span><span class="core"><i></i>SVG 制图</span></p>
+          <div class="sheets-row">
+            <a href="https://wqyorxyq.github.io/watermirror-whitebox/L01_inn.html" target="_blank" rel="noopener"><img src="assets/wm_L01_inn_plan.svg" alt="L01 旅店与断桥 平面图" loading="lazy"><span>L01 旅店与断桥</span></a>
+            <a href="https://wqyorxyq.github.io/watermirror-whitebox/L02_pharmacy.html" target="_blank" rel="noopener"><img src="assets/wm_L02_pharmacy_plan.svg" alt="L02 药房与地下药库 平面图" loading="lazy"><span>L02 药房与地下药库</span></a>
+            <a href="https://wqyorxyq.github.io/watermirror-whitebox/L03_clocktower.html" target="_blank" rel="noopener"><img src="assets/wm_L03_clocktower_plan.svg" alt="L03 钟楼与应急导流 平面图" loading="lazy"><span>L03 钟楼与应急导流</span></a>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="pill solid" href="https://lyrawang.itch.io/missingwatertown" target="_blank" rel="noopener">下载游戏 <span class="arr">↗</span></a>
+          <a class="pill" href="https://youtu.be/irdOrlhSAPo" target="_blank" rel="noopener">实机演示 <span class="arr">↗</span></a>
+          <a class="pill" href="https://wqyorxyq.github.io/watermirror-whitebox/">关卡白盒 <span class="arr">↗</span></a>
+          <a class="pill" href="projects/watermirror/">项目详情 <span class="arr">→</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- 02 前端网站 -->
+  <div class="cat reveal">
+    <div class="cat-label"><span class="n">02</span><h3>前端网站</h3><span class="en">Web</span></div>
+    <a class="tcard" href="projects/echorate/">
+      <div class="tilt"><div class="tilt-in" data-tilt><img src="assets/echorate.png" alt="EchoRate 截图" loading="lazy"><span class="sheen"></span></div></div>
+      <div>
+        <span class="core"><i></i>Vanilla JS</span>
+        <h4>EchoRate</h4>
+        <p class="zh">欧美流行专辑测评网站</p>
+        <p class="d">五维专辑测评、20 张专辑口味测试与标签推荐、私人 Top 10。原生 HTML / CSS / JavaScript，无框架。</p>
+        <span class="pill">查看项目 <span class="arr">→</span></span>
+      </div>
+    </a>
+  </div>
+
+  <footer class="foot"><span>© 2026 王沁扬</span><span><a href="https://lyrawang.itch.io/" target="_blank" rel="noopener">itch.io</a> · <a href="https://github.com/wqyorxyq" target="_blank" rel="noopener">GitHub</a> · <a href="#build">→ Build</a></span></footer>
+</section>
+
+<!-- ======================= BUILD ======================= -->
+<section id="build" class="view view-build" data-view="build" hidden>
+  <canvas id="matView" aria-hidden="true"></canvas>
+  <div class="view-head">
+    <div>
+      <h2>Build</h2>
+      <p>关注“系统是否可靠”。视觉感知、嵌入式与桌面应用 —— 结构清楚、可复现，每个项目都附代码与运行指南。</p>
+    </div>
+    <a class="back-btn" href="#">← 返回</a>
+  </div>
+
+  <div class="legend reveal"><span>No.</span><span>Project</span><span>What it does</span><span>Core</span><span></span></div>
+  <ol class="rows">
+    <li class="row reveal"><a href="projects/ridersense/" data-peek="assets/ridersense.png" data-m="0.990,-0.139,0.139,0.990" data-t="R(8°) · 旋转">
+      <span class="i">01</span><h4>RiderSense<span class="zh">后方来车触觉提醒研究原型</span></h4>
+      <span class="d">后向视频中的来车检测，转为方向性触觉提醒。</span>
+      <span class="core">YOLO · Haptics</span><span class="go">→</span></a></li>
+    <li class="row reveal"><a href="projects/blind-cup-guide/" data-peek="assets/blindcup.png" data-m="1.150,0,0,1.150" data-t="S(1.15) · 缩放">
+      <span class="i">02</span><h4>Blind Cup Guide<span class="zh">视障辅助抓杯原型</span></h4>
+      <span class="d">ONNX 杯子与手部检测 + 中文语音引导 + 网页控制台。</span>
+      <span class="core">C++ · OpenCV DNN</span><span class="go">→</span></a></li>
+    <li class="row reveal"><a href="projects/fire-rescue-car/" data-peek="assets/firecar.png" data-m="1,0.300,0,1" data-t="H(0.30) · 剪切">
+      <span class="i">03</span><h4>Fire Rescue Car<span class="zh">仓库消防救援巡检小车</span></h4>
+      <span class="d">巡线避障、火焰与安全标识检测、人员引导，支持模拟硬件。</span>
+      <span class="core">Raspberry Pi</span><span class="go">→</span></a></li>
+    <li class="row reveal"><a href="projects/hangzhou-metro/" data-peek="assets/metro.png" data-m="1.100,0,0.150,0.880" data-t="A · 一般线性变换">
+      <span class="i">04</span><h4>Metro Ticketing<span class="zh">杭州地铁自助购票模拟器</span></h4>
+      <span class="d">选站、票价、模拟支付与出票找零；JDK 17，无第三方依赖。</span>
+      <span class="core">Java Swing</span><span class="go">→</span></a></li>
+  </ol>
+
+  <div class="build-note reveal">
+    <div><b>Vision</b>YOLO · OpenCV DNN · ONNX，检测 → 追踪 → 决策的完整链路。</div>
+    <div><b>Hardware</b>树莓派、触觉反馈与语音输出；消防小车与抓杯原型支持模拟模式离线演示。</div>
+    <div><b>Software</b>C++17 / Python / Java，配网页控制台与运行指南。</div>
+  </div>
+
+  <div class="peek" aria-hidden="true"><img alt=""></div>
+  <div class="mat-hud" aria-hidden="true"><span class="t">T = I · 恒等变换</span><span class="mat" aria-hidden="true"><span class="mx"><i>1.00</i><i>0.00</i><i>0.00</i><i>1.00</i></span><span class="det">det <b>1.00</b></span></span></div>
+  <footer class="foot"><span>© 2026 王沁扬</span><span><a href="https://github.com/wqyorxyq" target="_blank" rel="noopener">GitHub</a> · <a href="#play">→ Games</a></span></footer>
+</section>
+
+<div class="wipe" aria-hidden="true"></div>
+<script src="home.js"></script>
+</body>
+</html>
