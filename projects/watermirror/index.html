@@ -52,35 +52,17 @@
 </div>
 
 <div class="wm spec">
-<h2>白盒图纸与设计规格</h2>
-<p>除了已发布的 Jam 版，我还写了一份故事更完整的策划版，三关另行设计。以下是它的设计规格，尚未做成可玩版本。</p>
-<div class="facts"><div><b>40</b>个锚点坐标</div><div><b>18</b>条核心证据</div><div><b>6</b>条推理规则</div><div><b>3 m</b>统一网格</div></div>
+<h2>白盒方案SVG</h2>
 <div class="bar"><div class="pick"><button data-lv="L01" aria-pressed="true">L01 旅店与断桥</button><button data-lv="L02" aria-pressed="false">L02 药房与地下药库</button><button data-lv="L03" aria-pressed="false">L03 钟楼与应急导流</button></div></div>
   <div data-for="L01">
     <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L01_inn.html"><img src="../../assets/wm_L01_inn_plan.svg" alt="L01 旅店与断桥 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L01_inn.html"><img src="../../assets/wm_L01_inn_mass.svg" alt="L01 旅店与断桥 体块图" loading="lazy"></a></div>
-    <p class="gate">出口条件：修好断桥，并核对“谁割了桥索”的证词。两项都满足才开门。</p>
   </div>
   <div data-for="L02" hidden>
     <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L02_pharmacy.html"><img src="../../assets/wm_L02_pharmacy_plan.svg" alt="L02 药房与地下药库 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L02_pharmacy.html"><img src="../../assets/wm_L02_pharmacy_mass.svg" alt="L02 药房与地下药库 体块图" loading="lazy"></a></div>
-    <p class="gate">出口条件：排空地库积水、打开保险柜，并比对事故时刻。两项都满足才开门。</p>
   </div>
   <div data-for="L03" hidden>
     <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L03_clocktower.html"><img src="../../assets/wm_L03_clocktower_plan.svg" alt="L03 钟楼与应急导流 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L03_clocktower.html"><img src="../../assets/wm_L03_clocktower_mass.svg" alt="L03 钟楼与应急导流 体块图" loading="lazy"></a></div>
-    <p class="gate">出口条件：完成现实导流，并用前两关证据还原时间线。两项都满足才开门。</p>
   </div>
-  <div class="anchors">
-    <svg role="group" aria-label="锚点分布图"></svg>
-    <div class="anchor-side">
-      <div class="bar"><div class="pick"><button data-ly="P" aria-pressed="true">现实</button><button data-ly="H" aria-pressed="false">历史</button></div></div>
-      <div class="anchor-info" aria-live="polite"></div>
-      <p class="key"><i class="k-m"></i>水镜<i class="k-p"></i>证据<i></i>其他<i class="k-u"></i>空心为高处</p>
-    </div>
-  </div>
-<div class="rules">
-  <div><b>历史拿信息，现实做操作</b>水镜通向同一地点的历史空间。玩家只带回线索，不带回物品；历史里的操作也不会改变现实。</div>
-  <div><b>证据还原同一晚</b><ol><li><time>20:05</time>上游闸室失效</li><li><time>20:12</time>林岚转桥，向西岸疏散</li><li><time>20:18</time>警钟迟到 13 分钟才响</li></ol></div>
-  <div><b>AI 只负责说话</b>方案里 NPC 可以自由问答，但证据、开门和结局都由本地状态机判定。断网时改用固定话题，照样能通关。</div>
-</div>
 </div>
 
 <div class="wm">
