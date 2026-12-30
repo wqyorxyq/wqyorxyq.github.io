@@ -6,7 +6,7 @@
 <meta property="og:title" content="《水镜遗城》· UE5 第一人称解谜 × 第三人称平台跳跃"><meta property="og:description" content="玩家经水镜在历史与现实世界之间穿梭，以空间谜题与 NPC 证词交替推进三个关卡。">
 <meta property="og:url" content="https://wqyorxyq.github.io/projects/watermirror/"><meta property="og:image" content="https://img.youtube.com/vi/irdOrlhSAPo/hqdefault.jpg">
 <meta name="theme-color" content="#0a35c9">
-<link rel="stylesheet" href="../../style.css"></head><body class="theme-play">
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../wm.css"></head><body class="theme-play">
 <main class="wrap narrow"><a class="back" href="../../#play">← Games</a>
 <h1>《水镜遗城》</h1><p class="zh big">UE5 第一人称解谜 × 第三人称平台跳跃 · Jam 发布名 MissingWaterTown</p>
 <div class="tags"><span class="tag">UE5</span><span class="tag">Blueprint</span><span class="tag">DataTable</span><span class="tag">白盒 / 灰盒</span><span class="tag">GDD</span><span class="tag">Git LFS</span></div>
@@ -14,6 +14,7 @@
   <div><b>Role</b>主策划 · 关卡 / 技术策划 · 程序 · UI 设计</div>
   <div><b>Period</b>2026.10 – 2026.11</div>
   <div><b>Platform</b>Windows · itch.io</div>
+  <div><b>Project files</b>UE 工程私有，可在面试中演示</div>
 </div>
 <p class="lead">平台跳跃关卡制游戏：玩家经水镜在历史和现实世界之间穿梭，反复操作空间机关。以空间谜题与 NPC 证词交替推进三个关卡；第一人称解谜与第三人称跳跃穿梭交织作为核心机制。</p>
 <p class="en">A level-based UE5 puzzle-platformer. Step through the water mirror between past and present, read the space, then operate it.</p>
@@ -28,15 +29,72 @@
   <li><div><b>协作与交付</b>作为团队领导者，全面掌控任务节奏，进行团队间沟通并划分 DDL。以 45 项任务、6 个内部里程碑（灰盒 → 串关 → 内容冻结 → 候选包）推进，用 Git LFS 协调策划、程序、技术美术与美术工作；在飞书编写每关防卡关验收用例，参与 UI 结构与部分 UMG 原型、发布资料与演示整理。</div></li>
 </ol>
 
-<h2>关卡手稿</h2>
-<figure class="sketch"><a href="../../assets/wm_sketch_L1.webp" target="_blank" rel="noopener"><img class="shot" src="../../assets/wm_sketch_L1.webp" alt="L1 河边断桥 手绘关卡草图" loading="lazy"></a><figcaption>L1 河边断桥</figcaption></figure>
-<figure class="sketch"><a href="../../assets/wm_sketch_L2.webp" target="_blank" rel="noopener"><img class="shot" src="../../assets/wm_sketch_L2.webp" alt="L2 花药铺与井 手绘关卡草图" loading="lazy"></a><figcaption>L2 花药铺与井</figcaption></figure>
-<figure class="sketch"><a href="../../assets/wm_sketch_L3.webp" target="_blank" rel="noopener"><img class="shot" src="../../assets/wm_sketch_L3.webp" alt="L3 记忆迷径 手绘关卡草图" loading="lazy"></a><figcaption>L3 记忆迷径</figcaption></figure>
-
-<h2>标题字设计</h2>
-<div class="pair lettering">
-<figure class="sketch"><a href="../../assets/wm_title_a.webp" target="_blank" rel="noopener"><img class="shot" src="../../assets/wm_title_a.webp" alt="手写标题字 Missing" loading="lazy"></a><figcaption>Missing</figcaption></figure>
-<figure class="sketch"><a href="../../assets/wm_title_b.webp" target="_blank" rel="noopener"><img class="shot" src="../../assets/wm_title_b.webp" alt="手写标题字 Missing Water Town" loading="lazy"></a><figcaption>Missing Water Town</figcaption></figure>
+<div class="wm">
+<h2 id="evolution">从手稿到实机</h2>
+<section class="evo">
+  <div class="evo-h"><h3>L1 河边断桥</h3></div>
+  <div class="stage paper"><img class="now" src="../../assets/wm/sketch_l1.webp" alt="河边断桥 手稿"></div>
+  <div class="steps"><button data-i="0" aria-pressed="true" data-src="../../assets/wm/sketch_l1.webp" data-alt="河边断桥 手稿" data-note="断桥隔开两岸，小船挡在对岸，水车拉杆控制水流。蓝色小图是水镜另一侧的历史空间，桥在那里是完整的。">手稿</button><button data-i="1" aria-pressed="false" data-src="../../assets/wm/l1_box.webp" data-alt="河边断桥 UE 白盒" data-note="同一座桥：红色方块是堵路的小船，绿色是桥面。先验证“历史里看见原因，回现实拉开水闸”能不能读懂。">UE 白盒</button><button data-i="2" aria-pressed="false" data-src="../../assets/wm/l1_game.webp" data-alt="河边断桥 发布版实机" data-note="方块换成小船和木桥，机关与站位沿用白盒。">发布版实机</button></div>
+  <p class="evo-note" aria-live="polite">断桥隔开两岸，小船挡在对岸，水车拉杆控制水流。蓝色小图是水镜另一侧的历史空间，桥在那里是完整的。</p>
+</section>
+<section class="evo">
+  <div class="evo-h"><h3>L2 花药铺与井</h3></div>
+  <div class="stage paper"><img class="now" src="../../assets/wm/sketch_l2.webp" alt="花药铺与井 手稿"></div>
+  <div class="steps"><button data-i="0" aria-pressed="true" data-src="../../assets/wm/sketch_l2.webp" data-alt="花药铺与井 手稿" data-note="从旧井进入历史，按木箱、花架、雨棚、阳台、阁楼的顺序往上跳。">手稿</button><button data-i="1" aria-pressed="false" data-src="../../assets/wm/l2_box.webp" data-alt="花药铺与井 UE 白盒" data-note="手稿里的五级平台逐个落成方块，编号直接写在场景里，用来测跳跃距离和检查点。">UE 白盒</button><button data-i="2" aria-pressed="false" data-src="../../assets/wm/l2_game.webp" data-alt="花药铺与井 发布版实机" data-note="路线搬到小镇屋顶的云上平台，终点仍是阁楼，并加入滑翔、冲刺和回声脉冲。">发布版实机</button></div>
+  <p class="evo-note" aria-live="polite">从旧井进入历史，按木箱、花架、雨棚、阳台、阁楼的顺序往上跳。</p>
+</section>
+<section class="evo">
+  <div class="evo-h"><h3>L3 记忆迷径</h3></div>
+  <div class="stage paper"><img class="now" src="../../assets/wm/sketch_l3.webp" alt="记忆迷径 手稿"></div>
+  <div class="steps"><button data-i="0" aria-pressed="true" data-src="../../assets/wm/sketch_l3.webp" data-alt="记忆迷径 手稿" data-note="街巷、死胡同和跳跃区拼成迷宫，M5 喷泉与 M2 两面水镜连接历史集市。">手稿</button><button data-i="1" aria-pressed="false" data-src="../../assets/wm/l3_box.webp" data-alt="记忆迷径 UE 白盒" data-note="黄色是跳跃路线，青色是检查点，绿色楼梯通向高处。">UE 白盒</button><button data-i="2" aria-pressed="false" data-src="../../assets/wm/l3_town.webp" data-alt="记忆迷径 街区搭建" data-note="用统一的房屋体块把街巷围合起来，确认视线和高差。">街区搭建</button></div>
+  <p class="evo-note" aria-live="polite">街巷、死胡同和跳跃区拼成迷宫，M5 喷泉与 M2 两面水镜连接历史集市。</p>
+</section>
 </div>
-<p class="note">白盒图集、锚点表与 GDD 见 <a href="https://wqyorxyq.github.io/watermirror-whitebox/">watermirror-whitebox</a>。UE 工程位于团队仓库 Gamejammissingcity/ue-jam（私有，可在面试中演示）。</p>
-</main></body></html>
+
+<div class="wm spec">
+<h2>白盒图纸与设计规格</h2>
+<p>除了已发布的 Jam 版，我还写了一份故事更完整的策划版，三关另行设计。以下是它的设计规格，尚未做成可玩版本。</p>
+<div class="facts"><div><b>40</b>个锚点坐标</div><div><b>18</b>条核心证据</div><div><b>6</b>条推理规则</div><div><b>3 m</b>统一网格</div></div>
+<div class="bar"><div class="pick"><button data-lv="L01" aria-pressed="true">L01 旅店与断桥</button><button data-lv="L02" aria-pressed="false">L02 药房与地下药库</button><button data-lv="L03" aria-pressed="false">L03 钟楼与应急导流</button></div></div>
+  <div data-for="L01">
+    <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L01_inn.html"><img src="../../assets/wm_L01_inn_plan.svg" alt="L01 旅店与断桥 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L01_inn.html"><img src="../../assets/wm_L01_inn_mass.svg" alt="L01 旅店与断桥 体块图" loading="lazy"></a></div>
+    <p class="gate">出口条件：修好断桥，并核对“谁割了桥索”的证词。两项都满足才开门。</p>
+  </div>
+  <div data-for="L02" hidden>
+    <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L02_pharmacy.html"><img src="../../assets/wm_L02_pharmacy_plan.svg" alt="L02 药房与地下药库 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L02_pharmacy.html"><img src="../../assets/wm_L02_pharmacy_mass.svg" alt="L02 药房与地下药库 体块图" loading="lazy"></a></div>
+    <p class="gate">出口条件：排空地库积水、打开保险柜，并比对事故时刻。两项都满足才开门。</p>
+  </div>
+  <div data-for="L03" hidden>
+    <div class="plans"><a href="https://wqyorxyq.github.io/watermirror-whitebox/L03_clocktower.html"><img src="../../assets/wm_L03_clocktower_plan.svg" alt="L03 钟楼与应急导流 平面图" loading="lazy"></a><a href="https://wqyorxyq.github.io/watermirror-whitebox/L03_clocktower.html"><img src="../../assets/wm_L03_clocktower_mass.svg" alt="L03 钟楼与应急导流 体块图" loading="lazy"></a></div>
+    <p class="gate">出口条件：完成现实导流，并用前两关证据还原时间线。两项都满足才开门。</p>
+  </div>
+  <div class="anchors">
+    <svg role="group" aria-label="锚点分布图"></svg>
+    <div class="anchor-side">
+      <div class="bar"><div class="pick"><button data-ly="P" aria-pressed="true">现实</button><button data-ly="H" aria-pressed="false">历史</button></div></div>
+      <div class="anchor-info" aria-live="polite"></div>
+      <p class="key"><i class="k-m"></i>水镜<i class="k-p"></i>证据<i></i>其他<i class="k-u"></i>空心为高处</p>
+    </div>
+  </div>
+<div class="rules">
+  <div><b>历史拿信息，现实做操作</b>水镜通向同一地点的历史空间。玩家只带回线索，不带回物品；历史里的操作也不会改变现实。</div>
+  <div><b>证据还原同一晚</b><ol><li><time>20:05</time>上游闸室失效</li><li><time>20:12</time>林岚转桥，向西岸疏散</li><li><time>20:18</time>警钟迟到 13 分钟才响</li></ol></div>
+  <div><b>AI 只负责说话</b>方案里 NPC 可以自由问答，但证据、开门和结局都由本地状态机判定。断网时改用固定话题，照样能通关。</div>
+</div>
+</div>
+
+<div class="wm">
+<h2 id="ui">UI 动画设计</h2>
+<div class="tiles">
+  <figure><div class="tile letter-a" role="button" tabindex="0" aria-label="手写标题 Missing，点击重播"><div class="art"><img class="bg" src="../../assets/wm/letter_a_bg.webp" alt=""><img class="ink" src="../../assets/wm/letter_a.webp" alt=""></div></div><figcaption>标题手稿一</figcaption></figure>
+  <figure><div class="tile letter-b" role="button" tabindex="0" aria-label="手写标题 Missing Water Town，点击重播"><div class="art"><img class="bg" src="../../assets/wm/letter_b_bg.webp" alt=""><img class="sp" style="left:14.4%;top:74.2%;width:18.9%" src="../../assets/wm/letter_b_s1.webp" alt=""><img class="sp" style="left:69%;top:69%;width:8%" src="../../assets/wm/letter_b_s2.webp" alt=""><img class="ink r1" src="../../assets/wm/letter_b.webp" alt=""><img class="ink r2" src="../../assets/wm/letter_b.webp" alt=""><img class="ink r3" src="../../assets/wm/letter_b.webp" alt=""></div></div><figcaption>标题手稿二</figcaption></figure>
+  <figure><div class="tile logo-tile" role="button" tabindex="0" aria-label="游戏标题动画，点击重播"><div class="art"></div></div><figcaption>游戏内标题<span class="mini"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="zh" aria-pressed="false">中文</button></span></figcaption></figure>
+</div>
+<div class="uis">
+  <div class="bar"><div class="pick"><button data-i="0" data-s="title" aria-pressed="true" data-note="手写标题、便签和角色照片拼在一起，按钮像撕下来的彩纸。">主菜单</button><button data-i="1" data-s="dialogue" aria-pressed="false" data-note="名牌压在对话框边上，历史记录随时可以翻看。">对话</button><button data-i="2" data-s="notebook" aria-pressed="false" data-note="线索用图钉和红线连起来，右侧便签写着当前目标。">笔记本</button><button data-i="3" data-s="mappuzzle" aria-pressed="false" data-note="对照证词在旧城地图上标记路线，对错用颜色和线型区分。">地图推理</button><button data-i="4" data-s="pause" aria-pressed="false" data-note="左侧书签式按钮，右侧是打开的进度笔记。">暂停</button><button data-i="5" data-s="options" aria-pressed="false" data-note="整页倾斜的橙色版式，滑杆跟着同一角度。">设置</button><button data-i="6" data-s="ending" aria-pressed="false" data-note="旅程回顾，收集到的线索和用时留在便签上。">结局</button></div><div class="pick"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="zh" aria-pressed="false">中文</button></div></div>
+  <div class="stage"><img class="now" src="../../assets/wm/ui_title_en.webp" alt="主菜单 界面" loading="lazy"></div>
+  <p class="uis-note" aria-live="polite">手写标题、便签和角色照片拼在一起，按钮像撕下来的彩纸。</p>
+</div>
+<div class="clips"><figure><video src="../../assets/wm/clip_mirror.mp4" poster="../../assets/wm/clip_mirror.webp" muted loop playsinline preload="none" aria-label="实机：穿过水镜的涟漪转场"></video><figcaption>实机：穿过水镜的涟漪转场</figcaption></figure><figure><video src="../../assets/wm/clip_dialogue.mp4" poster="../../assets/wm/clip_dialogue.webp" muted loop playsinline preload="none" aria-label="实机：对话与追问选项"></video><figcaption>实机：对话与追问选项</figcaption></figure><figure><video src="../../assets/wm/clip_note.mp4" poster="../../assets/wm/clip_note.webp" muted loop playsinline preload="none" aria-label="实机：笔记本切换线索与人物"></video><figcaption>实机：笔记本切换线索与人物</figcaption></figure></div>
+</div>
+</main><script src="../../wm.js"></script></body></html>
