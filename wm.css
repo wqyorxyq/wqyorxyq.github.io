@@ -30,7 +30,17 @@
 /* whitebox plans */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .plans a{display:block;background:#fafaf7;border-radius:4px;overflow:hidden}
-.plans img{width:100%;aspect-ratio:1500/980;object-fit:contain}
+.plans img{width:100%;aspect-ratio:1500/812;object-fit:contain}
+.anchors{margin-top:28px}
+.anchors .pick{margin-bottom:14px}
+.anchors svg{width:100%;height:auto;display:block}
+.anchors line{stroke:#ffffff26;stroke-width:.05}
+.anchors .dot{fill:#fff;stroke:#fff;stroke-width:.18;transition:r .2s}
+.anchors .mirror .dot{fill:#8fe3ff;stroke:#8fe3ff}
+.anchors .proof .dot{fill:#ffde59;stroke:#ffde59}
+.anchors .up .dot{fill:#0a35c9}
+.anchors g:hover .dot{r:.95px}
+.anchors text{fill:#c6d2ff;font:500 .95px var(--mn);text-anchor:middle;pointer-events:none}
 
 /* UI motion */
 .tiles{display:grid;grid-template-columns:1.413fr .87fr .87fr;gap:12px;margin-bottom:28px}
@@ -66,6 +76,7 @@
 .home-ui .letter-a{aspect-ratio:1.75}
 .home-ui .letter-a .ink{padding:0 9%}
 .home-ui .sheets-h a{color:#fff;font-size:13px}
+.sheets-row a>img[src*="wm_L0"]{object-fit:contain;background:#fafaf7}
 .sheets-row .morph{position:relative;display:block;padding:0;background:#fff}
 .sheets-row .morph img+img{position:absolute;inset:0;height:100%;object-fit:cover;clip-path:circle(0 at 50% 50%);transition:clip-path .8s cubic-bezier(.4,0,.2,1)}
 .sheets-row a:hover .morph img+img,.sheets-row a:focus-visible .morph img+img{clip-path:circle(75% at 50% 50%)}
