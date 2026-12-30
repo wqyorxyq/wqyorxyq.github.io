@@ -31,15 +31,21 @@
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .plans a{display:block;background:#fafaf7;border-radius:4px;overflow:hidden}
 .plans img{width:100%;aspect-ratio:1500/812;object-fit:contain}
-.anchors{margin-top:28px}
-.anchors .pick{margin-bottom:14px}
+.anchors{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;align-items:start;margin-top:28px}
+.anchors g{cursor:pointer;outline:none}
+.anchors .hit{fill:transparent}
+.anchor-info{display:block;margin:18px 0;min-height:3.4em}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;font-size:13px;color:var(--m)}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fff;margin-right:5px}
+.key .k-m{background:#8fe3ff}.key .k-p{background:#ffde59}.key .k-u{background:none;border:1.5px solid #fff}
 .anchors svg{width:100%;height:auto;display:block}
 .anchors line{stroke:#ffffff26;stroke-width:.05}
 .anchors .dot{fill:#fff;stroke:#fff;stroke-width:.18;transition:r .2s}
 .anchors .mirror .dot{fill:#8fe3ff;stroke:#8fe3ff}
 .anchors .proof .dot{fill:#ffde59;stroke:#ffde59}
 .anchors .up .dot{fill:#0a35c9}
-.anchors g:hover .dot{r:.95px}
+.anchors g.on .dot,.anchors g:hover .dot{r:.8px}
+.anchors g.on text{fill:#fff;font-weight:700}
 .anchors text{fill:#c6d2ff;font:500 .95px var(--mn);text-anchor:middle;pointer-events:none}
 
 /* UI motion */
@@ -83,6 +89,7 @@
 
 @media (max-width:760px){
   .tiles{grid-template-columns:1fr 1fr}.tiles figure:first-child{grid-column:1/-1}
-  .clips{grid-template-columns:1fr}
+  .clips,.anchors{grid-template-columns:1fr}
+  .anchor-info{min-height:0}
   .plans{grid-template-columns:1fr}
 }

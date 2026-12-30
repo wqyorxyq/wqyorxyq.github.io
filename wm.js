@@ -152,15 +152,19 @@
     const svg = $('.anchors svg', sp), lv = $$('button[data-lv]', sp), ly = $$('button[data-ly]', sp);
     let L = 'L01', Y = 'P', data = [];
     const el = (n, a, t) => { const e = document.createElementNS('http://www.w3.org/2000/svg', n); for (const k in a) e.setAttribute(k, a[k]); if (t) e.textContent = t; return e; };
+    const out = $('.anchor-info', sp);
+    const pick = (g, a) => { $$('g.on', svg).forEach(o => o.classList.remove('on')); g.classList.add('on'); out.textContent = `${a[2]} · ${a[7]}`; };
     const draw = () => {
-      const [w, h] = size[L][Y]; svg.innerHTML = ''; svg.setAttribute('viewBox', `-1 -1 41 ${h + 2}`);
+      const [w, h] = size[L][Y]; svg.innerHTML = ''; svg.setAttribute('viewBox', `-1 -1 ${w + 2} ${h + 2}`); let first;
       for (let x = 0; x <= w; x += 3) svg.append(el('line', { x1: x, y1: 0, x2: x, y2: h }));
       for (let y = 0; y <= h; y += 3) svg.append(el('line', { x1: 0, y1: y, x2: w, y2: y }));
       data.filter(a => a[0] === L && a[1] === Y).forEach(a => {
-        const x = a[4] / 100, y = a[5] / 100, g = el('g', { class: kind(a[2]) + (a[6] ? ' up' : '') });
-        g.append(el('circle', { cx: x, cy: y, r: .55, class: 'dot' }), el('text', { x, y: y - 1.2 }, a[2].replace(/_[PH]$|_(Bridge|Flow|Phase|View|Final)$/, '')));
-        svg.append(g);
+        const x = a[4] / 100, y = a[5] / 100, g = el('g', { class: kind(a[2]) + (a[6] ? ' up' : ''), tabindex: 0, role: 'button', 'aria-label': a[2] + ' ' + a[7] });
+        g.append(el('circle', { cx: x, cy: y, r: 1.5, class: 'hit' }), el('circle', { cx: x, cy: y, r: .55, class: 'dot' }), el('text', { x, y: y - 1.2 }, a[2].replace(/_[PH]$|_(Bridge|Flow|Phase|View|Final)$/, '')));
+        ['pointerenter', 'focus', 'click'].forEach(k => g.addEventListener(k, () => pick(g, a)));
+        svg.append(g); first = first || [g, a];
       });
+      if (first) pick(...first);
       $$('[data-for]', sp).forEach(p => { p.hidden = p.dataset.for !== L; });
       lv.forEach(b => b.setAttribute('aria-pressed', b.dataset.lv === L)); ly.forEach(b => b.setAttribute('aria-pressed', b.dataset.ly === Y));
     };
